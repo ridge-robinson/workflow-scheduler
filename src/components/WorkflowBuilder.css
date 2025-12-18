@@ -1,0 +1,638 @@
+.workflow-builder {
+  width: 100%;
+}
+
+.workflow-selector {
+  margin-bottom: var(--spacing-md);
+  padding: var(--spacing-md);
+  background: var(--abel-gray-50);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--abel-gray-200);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--spacing-md);
+  flex-wrap: wrap;
+}
+
+.workflow-selector label {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.workflow-create-buttons {
+  display: flex;
+  gap: var(--spacing-sm);
+  flex-wrap: wrap;
+}
+
+.create-recurring-workflow-button,
+.create-starting-workflow-button {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm) var(--spacing-md);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.create-recurring-workflow-button {
+  background: var(--abel-primary);
+}
+
+.create-recurring-workflow-button:hover {
+  background: var(--abel-primary-dark);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+.create-starting-workflow-button {
+  background: var(--abel-accent);
+}
+
+.create-starting-workflow-button:hover {
+  background: #0099d6;
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+.workflow-switch-select {
+  padding: var(--spacing-sm);
+  border: 2px solid var(--abel-gray-200);
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  min-width: 300px;
+  color: var(--text-primary);
+  background: white;
+}
+
+.workflow-switch-select:focus {
+  outline: none;
+  border-color: var(--abel-primary);
+  box-shadow: 0 0 0 3px var(--abel-primary-light);
+}
+
+.workflow-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-lg);
+  padding-bottom: var(--spacing-md);
+  border-bottom: 2px solid var(--abel-gray-200);
+}
+
+.workflow-name-input {
+  font-size: 1.125rem;
+  font-weight: 600;
+  padding: var(--spacing-sm);
+  border: 2px solid var(--abel-gray-200);
+  border-radius: var(--radius-md);
+  width: 100%;
+  max-width: 400px;
+  color: var(--text-primary);
+  background: white;
+}
+
+.workflow-name-input:focus {
+  outline: none;
+  border-color: var(--abel-primary);
+  box-shadow: 0 0 0 3px var(--abel-primary-light);
+}
+
+.workflow-type-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--abel-gray-200);
+}
+
+.workflow-type-label,
+.workflow-threshold-section {
+  margin-top: 0.5rem;
+}
+
+.workflow-threshold-label,
+.workflow-connect-label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.workflow-threshold-label span,
+.workflow-connect-label span {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.threshold-inputs {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.workflow-type-select,
+.threshold-operator-select,
+.threshold-value-input,
+.threshold-subdivision-select,
+.workflow-connect-select {
+  padding: var(--spacing-sm);
+  border: 2px solid var(--abel-gray-200);
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  color: var(--text-primary);
+  background: white;
+}
+
+.workflow-type-select {
+  max-width: 300px;
+}
+
+.threshold-operator-select {
+  min-width: 200px;
+}
+
+.threshold-value-input {
+  width: 80px;
+}
+
+.threshold-subdivision-select {
+  min-width: 100px;
+}
+
+.workflow-connect-select {
+  max-width: 300px;
+}
+
+.workflow-type-select:focus,
+.threshold-operator-select:focus,
+.threshold-value-input:focus,
+.threshold-subdivision-select:focus,
+.workflow-connect-select:focus {
+  outline: none;
+  border-color: var(--abel-primary);
+  box-shadow: 0 0 0 3px var(--abel-primary-light);
+}
+
+.threshold-hint {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  font-style: italic;
+  margin-top: 0.25rem;
+}
+
+.workflow-hint {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  margin-top: 0.5rem;
+  font-style: italic;
+}
+
+.empty-workflow-state {
+  padding: 3rem;
+  text-align: center;
+  background: #f9f9f9;
+  border: 2px dashed #e0e0e0;
+  border-radius: 8px;
+  color: var(--text-secondary);
+}
+
+.empty-workflow-state p {
+  margin-bottom: 0.5rem;
+}
+
+.empty-workflow-state strong {
+  color: var(--text-primary);
+}
+
+.add-step-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background: var(--abel-primary);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.add-step-button:hover {
+  background: var(--abel-primary-dark);
+}
+
+.steps-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem;
+  color: #999;
+}
+
+.workflow-step {
+  border: 2px solid var(--abel-gray-200);
+  border-radius: 8px;
+  padding: 1.5rem;
+  background: #fafafa;
+}
+
+.step-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.step-info {
+  flex: 1;
+}
+
+.step-week {
+  display: inline-block;
+  background: var(--abel-primary);
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.step-info h4 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--text-primary);
+}
+
+.edit-button,
+.delete-button {
+  padding: 0.5rem;
+  background: transparent;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+  color: var(--text-secondary);
+  transition: all 0.2s;
+}
+
+.edit-button:hover {
+  background: #f0f4ff;
+  border-color: var(--abel-primary);
+  color: var(--abel-primary);
+}
+
+.delete-button:hover {
+  background: #fee;
+  border-color: #f44336;
+  color: #f44336;
+}
+
+.step-edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.step-name-input {
+  padding: 0.5rem;
+  border: 2px solid var(--abel-gray-200);
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.step-name-input:focus {
+  outline: none;
+  border-color: var(--abel-primary);
+}
+
+.step-fields {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.step-fields label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.week-number-input,
+.reminder-input {
+  padding: 0.5rem;
+  border: 2px solid var(--abel-gray-200);
+  border-radius: 4px;
+  width: 120px;
+}
+
+.step-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.save-button,
+.cancel-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.save-button {
+  background: var(--abel-primary);
+  color: white;
+}
+
+.save-button:hover {
+  background: var(--abel-primary-dark);
+}
+
+.cancel-button {
+  background: #e0e0e0;
+  color: var(--text-secondary);
+}
+
+.cancel-button:hover {
+  background: #d0d0d0;
+}
+
+.requirements-section {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--abel-gray-200);
+}
+
+.requirements-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.requirements-header h5 {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.add-requirement-button {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.375rem 0.75rem;
+  background: #f0f4ff;
+  color: var(--abel-primary);
+  border: 1px solid #667eea;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.75rem;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.add-requirement-button:hover {
+  background: var(--abel-primary);
+  color: white;
+}
+
+.no-requirements {
+  color: #999;
+  font-size: 0.875rem;
+  font-style: italic;
+}
+
+.requirements-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.service-requirement {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+}
+
+.requirement-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.requirement-header-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.requirement-details-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.requirement-type-badge {
+  padding: 0.25rem 0.5rem;
+  background: #e8f0fe;
+  color: #1967d2;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.requirement-name {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.requirement-duration {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.requirement-count {
+  font-size: 0.875rem;
+  color: #ea8600;
+  font-weight: 500;
+}
+
+.requirement-actions {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.edit-req-button,
+.delete-req-button {
+  padding: 0.375rem;
+  background: transparent;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+  color: var(--text-secondary);
+  transition: all 0.2s;
+}
+
+.edit-req-button:hover {
+  background: #f0f4ff;
+  border-color: var(--abel-primary);
+  color: var(--abel-primary);
+}
+
+.delete-req-button:hover {
+  background: #fee;
+  border-color: #f44336;
+  color: #f44336;
+}
+
+.requirement-edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  padding: 1rem;
+  background: #fafafa;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+}
+
+.form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-section label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.field-help-text {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  font-style: italic;
+  font-weight: normal;
+  margin-top: 0.25rem;
+}
+
+.requirement-type-select,
+.requirement-name-input,
+.requirement-duration-input,
+.count-input {
+  padding: 0.625rem;
+  border: 2px solid var(--abel-gray-200);
+  border-radius: 4px;
+  font-size: 0.875rem;
+  font-family: inherit;
+  transition: border-color 0.2s;
+}
+
+.requirement-type-select:focus,
+.requirement-name-input:focus,
+.requirement-duration-input:focus,
+.count-input:focus {
+  outline: none;
+  border-color: var(--abel-primary);
+}
+
+.count-type-toggle {
+  flex-direction: row !important;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.count-type-toggle input[type="checkbox"] {
+  width: auto;
+  cursor: pointer;
+}
+
+.count-inputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.count-inputs label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.count-input {
+  width: 100%;
+}
+
+.requirement-help {
+  font-size: 0.75rem;
+  color: var(--abel-primary);
+  cursor: help;
+  margin-left: 0.25rem;
+}
+
+.requirement-edit-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.save-req-button,
+.cancel-req-button {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.375rem 0.75rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.save-req-button {
+  background: var(--abel-primary);
+  color: white;
+}
+
+.cancel-req-button {
+  background: #e0e0e0;
+  color: var(--text-secondary);
+}
+

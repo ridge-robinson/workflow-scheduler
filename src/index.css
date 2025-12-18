@@ -1,0 +1,69 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* ABEL Helse Color Palette */
+  --abel-primary: #0066cc;
+  --abel-primary-dark: #0052a3;
+  --abel-primary-light: #e6f2ff;
+  --abel-secondary: #4a90e2;
+  --abel-accent: #00a8e8;
+  --abel-success: #28a745;
+  --abel-warning: #ffc107;
+  --abel-danger: #dc3545;
+  
+  /* Neutral Colors */
+  --abel-gray-50: #f8f9fa;
+  --abel-gray-100: #f1f3f5;
+  --abel-gray-200: #e9ecef;
+  --abel-gray-300: #dee2e6;
+  --abel-gray-400: #ced4da;
+  --abel-gray-500: #adb5bd;
+  --abel-gray-600: #868e96;
+  --abel-gray-700: #495057;
+  --abel-gray-800: #343a40;
+  --abel-gray-900: #212529;
+  
+  /* Text Colors */
+  --text-primary: #212529;
+  --text-secondary: #495057;
+  --text-muted: #868e96;
+  
+  /* Spacing */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+  
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.07);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--abel-gray-50);
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
